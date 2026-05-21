@@ -1,0 +1,15 @@
+name: ecg_monitor
+description: Monitor ECG en tiempo real con diagnóstico IA via Bluetooth
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.4.0
+  fl_chart: ^0.68.0
+  permission_handler: ^11.3.0
+
+flutter:
+  uses-material-design: true
